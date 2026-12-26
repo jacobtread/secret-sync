@@ -37,7 +37,7 @@ impl AwsSecretManager {
         // (See https://docs.aws.amazon.com/sdkref/latest/guide/settings-reference.html#EVarSettings)
         let mut builder = aws_config::from_env()
             .region(region_provider)
-            .behavior_version(BehaviorVersion::v2026_01_12());
+            .behavior_version(BehaviorVersion::v2026_12_14());
 
         if let Some(profile) = config.profile.as_ref() {
             builder = builder.profile_name(profile);
