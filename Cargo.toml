@@ -40,10 +40,7 @@ tracing-indicatif = "0.3.14"
 aws-config = { version = "=1.15.0", features = ["behavior-version-latest"] }
 
 # AWS Secrets Manager SDK
-aws-sdk-secretsmanager = { version = "=1.134.0", default-features = false, features = [
-    "default-https-client",
-    "rt-tokio",
-] }
+aws-sdk-secretsmanager = "=1.134.0"
 
 # Serialization
 serde = { version = "=1.0.230", features = ["derive"] }
