@@ -10,7 +10,7 @@ use crate::{
 };
 use async_trait::async_trait;
 use aws_config::{
-    BehaviorVersion, Region,
+    BehaviorVersion, ConfigLoader, Region,
     meta::region::{ProvideRegion, RegionProviderChain},
 };
 use aws_sdk_secretsmanager::{
@@ -35,7 +35,7 @@ impl AwsSecretManager {
 
         // Load the base configuration from env variables
         // (See https://docs.aws.amazon.com/sdkref/latest/guide/settings-reference.html#EVarSettings)
-        let mut builder = aws_config::from_env()
+        let mut builder = ConfigLoader::default()
             .region(region_provider)
             .behavior_version(BehaviorVersion::v2026_12_14());
 

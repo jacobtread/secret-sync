@@ -37,7 +37,7 @@ color-eyre = "=0.6.5"
 tracing-indicatif = "0.3.14"
 
 # AWS configuration
-aws-config = { version = "=1.15.0", features = ["behavior-version-latest"] }
+aws-config = "=1.15.0"
 
 # AWS Secrets Manager SDK
 aws-sdk-secretsmanager = "=1.134.0"
