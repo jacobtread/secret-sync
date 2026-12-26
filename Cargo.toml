@@ -20,38 +20,38 @@ eula = false
 clap = { version = "4.6.0", features = ["derive"] }
 
 # Asynchronous runtime & Helpers
-tokio = { version = "=1.52.3", features = ["full"] }
+tokio = { version = "=1.55.0", features = ["full"] }
 
 # Async in traits for dynamic dispatch
 async-trait = "0.1.89"
 
 # Logging
-tracing = "=0.1.44"
-tracing-subscriber = { version = "=0.3.23", features = ["env-filter"] }
+tracing = "=0.1.45"
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter"] }
 
 # Error handling
-eyre = "=0.6.12"
+eyre = "=0.6.14"
 color-eyre = "=0.6.5"
 
 # Tracing progress indicator
 tracing-indicatif = "0.3.14"
 
 # AWS configuration
-aws-config = { version = "=1.8.18", features = ["behavior-version-latest"] }
+aws-config = { version = "=1.15.0", features = ["behavior-version-latest"] }
 
 # AWS Secrets Manager SDK
-aws-sdk-secretsmanager = { version = "=1.108.0", default-features = false, features = [
-  "default-https-client",
-  "rt-tokio",
+aws-sdk-secretsmanager = { version = "=1.134.0", default-features = false, features = [
+    "default-https-client",
+    "rt-tokio",
 ] }
 
 # Serialization
-serde = { version = "=1.0.228", features = ["derive"] }
-serde_json = "=1.0.150"
-toml = { version = "=1.1.2", features = ["preserve_order"] }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+toml = { version = "=1.2.3", features = ["preserve_order"] }
 
 # Automatic mock generation for tests
-mockall = "0.14.0"
+mockall = "0.15.0"
 
 # Glob matching
 fast-glob = "1.0.1"
@@ -61,7 +61,7 @@ indexmap = { version = "2.13.1", features = ["serde"] }
 
 [dev-dependencies]
 # Test containers for integration tests
-testcontainers = "=0.27.3"
+testcontainers = "=0.29.2"
 # Temporary file paths
 tempfile = "3.27.0"
 # Command line assertions for tests
