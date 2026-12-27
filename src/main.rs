@@ -289,7 +289,7 @@ async fn app(args: Args) -> eyre::Result<Output> {
                 eyre::bail!(
                     "no files matching filter within \"{}\"",
                     config_path.display()
-                )
+                );
             }
 
             let total_files = files.len();
@@ -308,7 +308,7 @@ async fn app(args: Args) -> eyre::Result<Output> {
                 eyre::bail!(
                     "no files matching filter within \"{}\"",
                     config_path.display()
-                )
+                );
             }
 
             let total_files = files.len();

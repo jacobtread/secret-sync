@@ -167,7 +167,9 @@ pub async fn read_config_file(path: &Path) -> eyre::Result<Config> {
     match extension {
         "json" => parse_config_file_json(&value),
         "toml" => parse_config_file_toml(&value),
-        ext => eyre::bail!("unsupported config file extension \"{ext}\""),
+        ext => {
+            eyre::bail!("unsupported config file extension \"{ext}\"");
+        }
     }
 }
 

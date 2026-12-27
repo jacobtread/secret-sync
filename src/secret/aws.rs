@@ -77,7 +77,7 @@ impl SecretManager for AwsSecretManager {
                     .as_service_error()
                     .is_some_and(|value| value.is_resource_not_found_exception())
                 {
-                    eyre::bail!("secret \"{name}\" not found")
+                    eyre::bail!("secret \"{name}\" not found");
                 }
 
                 tracing::error!(?error, "failed to get secret value");
@@ -93,7 +93,7 @@ impl SecretManager for AwsSecretManager {
             return Ok(Secret::Binary(value.into_inner()));
         }
 
-        eyre::bail!("no valid secret found for \"{name}\" ")
+        eyre::bail!("no valid secret found for \"{name}\" ");
     }
 
     async fn set_secret(

@@ -9,6 +9,11 @@ homepage = "https://github.com/jacobtread/secret-sync"
 readme = "./README.md"
 license = "MIT"
 
+[lints.cargo]
+# Redundant according to clippy but required by dist for bundling purposes
+# both must be specified
+redundant_homepage = "allow"
+
 [package.metadata.wix]
 upgrade-guid = "9BB16D1C-DA14-498C-B771-AE17B033A3E9"
 path-guid = "DD93F378-398C-4B6C-8101-0EE96F8D8E53"
